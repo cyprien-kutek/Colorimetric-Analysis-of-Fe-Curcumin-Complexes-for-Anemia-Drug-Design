@@ -1,7 +1,7 @@
 # Colorimetric Analysis of Fe-Curcumin Complexes for Anemia Drug Design
 
 ## Overview
-This project explores two complementary **colorimetric methods** for determining iron content in dietary supplements, addressing the widespread issue of **iron deficiency anemia**. Nearly 20% of the world’s population is affected, with significant impacts on health and athletic performance.
+This project explores two complementary **colorimetric methods** for determining iron content in dietary supplements, addressing the widespread issue of **iron deficiency anemia**. Nearly 20% of the world’s population is affected, with significant impacts on health and athletic performance. Main documents are in French.
 
 The aim is to compare:
 1. **A precise laboratory method** using the Fe(II)–orthophenanthroline (ferroin) complex.
